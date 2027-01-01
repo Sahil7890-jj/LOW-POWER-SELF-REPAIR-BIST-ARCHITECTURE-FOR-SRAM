@@ -1,0 +1,9 @@
+****** xsim v2026.2 (64-bit)
+PASS boot mode=0 ops=5100 map=00 bad=00
+PASS boot mode=1 ops=5100 map=01 bad=00
+PASS boot mode=2 ops=5100 map=11 bad=00
+PASS boot mode=3 ops=2560 map=11 bad=00
+PASS boot mode=4 ops=5100 map=10 bad=01
+PASS boot mode=5 ops=5100 map=00 bad=00
+PASS boot mode=0 ops=5100 map=00 bad=00
+PASS integrated regression: 7 boots, 1270 host readbacks, sleep/wake
