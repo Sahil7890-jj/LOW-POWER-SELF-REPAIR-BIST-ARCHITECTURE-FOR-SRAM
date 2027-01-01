@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 # Low Power Self-Repair BIST Architecture for SRAM
+=======
+# LOW-POWER-SELF-REPAIR-BIST-ARCHITECTURE-FOR-SRAM
+>>>>>>> 158c81916e660e5d49425344ea8eaef80b817622
